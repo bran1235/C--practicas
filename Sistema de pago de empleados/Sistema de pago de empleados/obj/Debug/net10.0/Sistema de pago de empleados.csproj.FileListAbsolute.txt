@@ -1,0 +1,16 @@
+C:\Users\brandon martinez\Desktop\programacion\c#\ejercicios chat jaja\Sistema de pago de empleados\Sistema de pago de empleados\obj\Debug\net10.0\Sistema de pago de empleados.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\brandon martinez\Desktop\programacion\c#\ejercicios chat jaja\Sistema de pago de empleados\Sistema de pago de empleados\obj\Debug\net10.0\Sistema de pago de empleados.AssemblyInfoInputs.cache
+C:\Users\brandon martinez\Desktop\programacion\c#\ejercicios chat jaja\Sistema de pago de empleados\Sistema de pago de empleados\obj\Debug\net10.0\Sistema de pago de empleados.AssemblyInfo.cs
+C:\Users\brandon martinez\Desktop\programacion\c#\ejercicios chat jaja\Sistema de pago de empleados\Sistema de pago de empleados\obj\Debug\net10.0\Sistema de pago de empleados.csproj.CoreCompileInputs.cache
+C:\Users\brandon martinez\Desktop\programacion\c#\ejercicios chat jaja\Sistema de pago de empleados\Sistema de pago de empleados\bin\Debug\net10.0\Sistema de pago de empleados.exe
+C:\Users\brandon martinez\Desktop\programacion\c#\ejercicios chat jaja\Sistema de pago de empleados\Sistema de pago de empleados\bin\Debug\net10.0\Sistema de pago de empleados.deps.json
+C:\Users\brandon martinez\Desktop\programacion\c#\ejercicios chat jaja\Sistema de pago de empleados\Sistema de pago de empleados\bin\Debug\net10.0\Sistema de pago de empleados.runtimeconfig.json
+C:\Users\brandon martinez\Desktop\programacion\c#\ejercicios chat jaja\Sistema de pago de empleados\Sistema de pago de empleados\bin\Debug\net10.0\Sistema de pago de empleados.runtimeconfig.dev.json
+C:\Users\brandon martinez\Desktop\programacion\c#\ejercicios chat jaja\Sistema de pago de empleados\Sistema de pago de empleados\bin\Debug\net10.0\Sistema de pago de empleados.dll
+C:\Users\brandon martinez\Desktop\programacion\c#\ejercicios chat jaja\Sistema de pago de empleados\Sistema de pago de empleados\bin\Debug\net10.0\Sistema de pago de empleados.pdb
+C:\Users\brandon martinez\Desktop\programacion\c#\ejercicios chat jaja\Sistema de pago de empleados\Sistema de pago de empleados\obj\Debug\net10.0\Sistema de pago de empleados.dll
+C:\Users\brandon martinez\Desktop\programacion\c#\ejercicios chat jaja\Sistema de pago de empleados\Sistema de pago de empleados\obj\Debug\net10.0\refint\Sistema de pago de empleados.dll
+C:\Users\brandon martinez\Desktop\programacion\c#\ejercicios chat jaja\Sistema de pago de empleados\Sistema de pago de empleados\obj\Debug\net10.0\Sistema de pago de empleados.pdb
+C:\Users\brandon martinez\Desktop\programacion\c#\ejercicios chat jaja\Sistema de pago de empleados\Sistema de pago de empleados\obj\Debug\net10.0\Sistema de pago de empleados.genruntimeconfig.cache
+C:\Users\brandon martinez\Desktop\programacion\c#\ejercicios chat jaja\Sistema de pago de empleados\Sistema de pago de empleados\obj\Debug\net10.0\ref\Sistema de pago de empleados.dll
+C:\Users\brandon martinez\Desktop\programacion\c#\ejercicios chat jaja\Sistema de pago de empleados\Sistema de pago de empleados\obj\Debug\net10.0\Sistema .00A98375.Up2Date
