@@ -1,0 +1,16 @@
+C:\Users\brandon martinez\Desktop\programacion\c#\ejercicios chat jaja\Control de acceso al gimnasio\Control de acceso al gimnasio\bin\Debug\net10.0\Control de acceso al gimnasio.exe
+C:\Users\brandon martinez\Desktop\programacion\c#\ejercicios chat jaja\Control de acceso al gimnasio\Control de acceso al gimnasio\bin\Debug\net10.0\Control de acceso al gimnasio.deps.json
+C:\Users\brandon martinez\Desktop\programacion\c#\ejercicios chat jaja\Control de acceso al gimnasio\Control de acceso al gimnasio\bin\Debug\net10.0\Control de acceso al gimnasio.runtimeconfig.json
+C:\Users\brandon martinez\Desktop\programacion\c#\ejercicios chat jaja\Control de acceso al gimnasio\Control de acceso al gimnasio\bin\Debug\net10.0\Control de acceso al gimnasio.runtimeconfig.dev.json
+C:\Users\brandon martinez\Desktop\programacion\c#\ejercicios chat jaja\Control de acceso al gimnasio\Control de acceso al gimnasio\bin\Debug\net10.0\Control de acceso al gimnasio.dll
+C:\Users\brandon martinez\Desktop\programacion\c#\ejercicios chat jaja\Control de acceso al gimnasio\Control de acceso al gimnasio\bin\Debug\net10.0\Control de acceso al gimnasio.pdb
+C:\Users\brandon martinez\Desktop\programacion\c#\ejercicios chat jaja\Control de acceso al gimnasio\Control de acceso al gimnasio\obj\Debug\net10.0\Control de acceso al gimnasio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\brandon martinez\Desktop\programacion\c#\ejercicios chat jaja\Control de acceso al gimnasio\Control de acceso al gimnasio\obj\Debug\net10.0\Control de acceso al gimnasio.AssemblyInfoInputs.cache
+C:\Users\brandon martinez\Desktop\programacion\c#\ejercicios chat jaja\Control de acceso al gimnasio\Control de acceso al gimnasio\obj\Debug\net10.0\Control de acceso al gimnasio.AssemblyInfo.cs
+C:\Users\brandon martinez\Desktop\programacion\c#\ejercicios chat jaja\Control de acceso al gimnasio\Control de acceso al gimnasio\obj\Debug\net10.0\Control de acceso al gimnasio.csproj.CoreCompileInputs.cache
+C:\Users\brandon martinez\Desktop\programacion\c#\ejercicios chat jaja\Control de acceso al gimnasio\Control de acceso al gimnasio\obj\Debug\net10.0\Control de acceso al gimnasio.dll
+C:\Users\brandon martinez\Desktop\programacion\c#\ejercicios chat jaja\Control de acceso al gimnasio\Control de acceso al gimnasio\obj\Debug\net10.0\refint\Control de acceso al gimnasio.dll
+C:\Users\brandon martinez\Desktop\programacion\c#\ejercicios chat jaja\Control de acceso al gimnasio\Control de acceso al gimnasio\obj\Debug\net10.0\Control de acceso al gimnasio.pdb
+C:\Users\brandon martinez\Desktop\programacion\c#\ejercicios chat jaja\Control de acceso al gimnasio\Control de acceso al gimnasio\obj\Debug\net10.0\Control de acceso al gimnasio.genruntimeconfig.cache
+C:\Users\brandon martinez\Desktop\programacion\c#\ejercicios chat jaja\Control de acceso al gimnasio\Control de acceso al gimnasio\obj\Debug\net10.0\ref\Control de acceso al gimnasio.dll
+C:\Users\brandon martinez\Desktop\programacion\c#\ejercicios chat jaja\Control de acceso al gimnasio\Control de acceso al gimnasio\obj\Debug\net10.0\Control .01A989FD.Up2Date
